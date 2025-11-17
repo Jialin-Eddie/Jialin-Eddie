@@ -22,7 +22,7 @@ I enjoy building investment frameworks that combine **factor signals**, **statis
   Multi-asset allocation · Risk budgeting · Return attribution · Scenario analysis
 
 - **Machine Learning / Applied Statistics**  
-  Time-series models · ARMA-GARCH · PCA / Random Matrix Theory · RL for allocation (DQN)
+  Time-series models · ARMA-GARCH · PCA / Random Matrix Theory
 
 ---
 
@@ -61,7 +61,7 @@ I enjoy building investment frameworks that combine **factor signals**, **statis
 
 ## 📊 Selected Projects
 
-### **Systematic Credit Signals (Portfolio-Ready)**  
+### **Systematic Credit Signals (Portfolio-Ready) (Developing and coming soon)**  
 *Valuation · Exposure · Sentiment · Return Attribution*  
 A full signal-to-portfolio pipeline with ensemble blending, directional confidence, regime calibration, and expected spread attribution.
 
