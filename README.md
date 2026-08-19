@@ -1,6 +1,6 @@
-# Jialin Zhao — Quantitative Research & Systematic Investing
+# Eddie — Quantitative Research & Systematic Investing
 
-Hi, I'm **Jialin**, currently working in **Quantitative Fixed Income Portfolio Management** and completing my Master of Finance at Frankfurt School.  
+Hi, I'm **Eddie**, currently working in **Quantitative Fixed Income Portfolio Management** and completing my Master of Finance at Frankfurt School.  
 My work focuses on **systematic investing**, **multi-asset allocation**, and **risk modelling**, with practical experience in both **buy-side PM desks** and **exchange-level risk models**.
 
 I enjoy building investment frameworks that combine **factor signals**, **statistical modelling**, and **macro intuition**, with a strong emphasis on robustness, explainability, and portfolio applicability.
