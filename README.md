@@ -1,121 +1,25 @@
-# Eddie — Quantitative Research & Systematic Investing
+# Jialin (Eddie) Zhao
 
-Hi, I'm **Eddie**, currently working in **Quantitative Fixed Income Portfolio Management** and completing my Master of Finance at Frankfurt School.  
-My work focuses on **systematic investing**, **multi-asset allocation**, and **risk modelling**, with practical experience in both **buy-side PM desks** and **exchange-level risk models**.
+**Agent Engineering · Quantitative Research · Model Validation**
 
-I enjoy building investment frameworks that combine **factor signals**, **statistical modelling**, and **macro intuition**, with a strong emphasis on robustness, explainability, and portfolio applicability.
+I build tools for quantitative research and agent workflows, with a focus on making decisions easy to trace and test. My background spans clearing-risk model validation, fixed-income portfolio research, and financial LLM evaluation.
 
----
+## Selected projects
 
-## 🔎 Focus Areas
+| Project | What to inspect |
+| --- | --- |
+| **[Gold Forecast Agent](https://github.com/Jialin-Eddie/gold-forecast-agent)** | An observe-mode forecasting prototype with deterministic factor processing, typed researcher cards, a configurable probability router, and a human confirmation step for review lessons. The LLM researcher loop is pending. [Router tests](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/tests/test_router.py) |
+| **[Portfolio-Traditional-OIS](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS)** | Monthly equity signal research and benchmark-relative portfolio construction. The optimizer models factor exposure, tracking error, and tail risk, with explicit relaxation and benchmark fallback. [Optimizer](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS/blob/385d71fac8ecf4a0d1e361d9b5be26e9910c53ff/src/optimizer.py) |
+| **[Quant-Brain](https://github.com/Jialin-Eddie/quant-brain-public)** | A local MCP server for retrieving quantitative research notes and staging agent-suggested changes for human review. [Tool definitions](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/server.py) |
+| **[DocTranslate](https://github.com/Jialin-Eddie/DocTranslate)** | A resumable, multi-agent PDF translation workflow with bounded parallelism, page coverage checks, and targeted rework. Runs in a compatible workflow host. [Orchestration](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate.js) |
 
-- **Systematic & Factor Investing**  
-  Momentum · Carry · Volatility Targeting · Signal Engineering · Multi-Factor Models
+[Read the project case studies](PORTFOLIO.md) for design decisions, verification, and current limitations.
 
-- **Fixed Income & Credit Portfolio Management**  
-  Sector tilts · Spread behaviour · Regime analysis · Credit mispricing models
+## Background
 
-- **Risk Modelling & Market Microstructure**  
-  VaR & ES · Stress Testing · Cover-2 liquidity · Backtesting · Copulas · GARCH
+- **Eurex Clearing (Deutsche Börse Group)** — Model validation internship covering VaR backtesting and liquidity stress testing.
+- **Tecta Invest and Allianz** — Fixed-income portfolio research and market and liquidity risk experience.
+- **iFinD (Hithink RoyalFlush)** — Financial LLM evaluation and comparison using structured scoring rubrics.
+- **Education** — Master of Finance, Frankfurt School of Finance & Management · BSc in Computing Mathematics, City University of Hong Kong.
 
-- **Portfolio Construction**  
-  Multi-asset allocation · Risk budgeting · Return attribution · Scenario analysis
-
-- **Machine Learning / Applied Statistics**  
-  Time-series models · ARMA-GARCH · PCA / Random Matrix Theory
-
----
-
-## 🏦 Professional Experience
-
-### **📌 Quantitative Fixed Income Portfolio Management — Versicherungskammer (Tecta Invest)**  
-*Portfolio Research & Systematic Credit Signals*
-
-- Built a **portfolio-ready Credit Mispricing Framework** combining  
-  **Valuation × Exposure × Sentiment** to support PM overweight/underweight decisions.  
-- Generated weekly **cross-sector signal dashboards**, translating model outputs into  
-  **sector tilts, bond rankings, and expected spread-tightening** contributions.  
-- Converted signal accuracy into actionable expected return:  
-  `E[Δspread] = P(correct) × Avg(move)` for position sizing.  
-- Conducted **real-time out-of-sample validation**, ensuring regime stability under rate shocks.  
-- Identified liquidity-asymmetric behaviour: strong OW accuracy (65–68%), weaker UW —  
-  consistent with market microstructure effects.  
-- Built a **cross-validated ensemble** (Valuation + Exposure) with statistical significance (z > 2.06).  
-- Linked signal behaviour to macro cycle drivers (policy, inflation, sector sensitivity),  
-  improving PM interpretability.
-
----
-
-### **📌 Model Validation — Eurex (Deutsche Börse Group)**  
-*Prisma VaR, Liquidity Stress Testing, Regulatory Backtesting*
-
-- Retrieved & processed **4 years of risk data** via Python + SQL to evaluate  
-  **Prisma Value-at-Risk** model performance (99% ETD, 99.5% OTC, 2-day liquidity horizon).  
-- Produced weekly **backtesting & statistical severity analyses** for regulatory compliance.  
-- Designed and executed **Cover-2 liquidity stress testing**, quantifying  
-  **37% depletion under dual-member default** and validating system resilience.  
-- Conducted **reverse stress tests** demonstrating liquidity sufficiency even under  
-  reserve exhaustion scenarios.
-
----
-
-## 📊 Selected Projects
-
-### **Systematic Credit Signals (Portfolio-Ready) (Developing and coming soon)**  
-*Valuation · Exposure · Sentiment · Return Attribution*  
-A full signal-to-portfolio pipeline with ensemble blending, directional confidence, regime calibration, and expected spread attribution.
-
----
-
-### **Market Risk Modelling (ARMA–GARCH + Copula VaR)**  
-- Modelled 21 equity/fixed-income funds using 15 years of data.  
-- Built ARMA-GARCH return processes + **copula-based dependence structure**.  
-- Ran **10,000 Monte Carlo simulations** for PD, rating assignment, and cluster analysis.  
-- Backtested at 95% confidence with no material deviations.
-
----
-
-### **Random Matrix Theory for Volatility Correlations**  
-- Applied RMT denoising to CSI 500 volatilities (10-year dataset).  
-- Achieved **5% portfolio risk reduction** via cleaned correlation matrix.  
-- Top 5 eigenvalues explained **40% of variance**, indicating dominant common factors.
-
----
-
-### **Momentum Strategy with Volatility Targeting (20-year, 5 ETFs)**  
-- Long top-2 of SPY/QQQ/TLT/GLD/EEM using 6-month lookback.  
-- Boosted annualized return **8.99% → 10.97%**, with higher Sortino/Sharpe.  
-- Added **10% vol target + dynamic leverage (max 2x)**, cutting max drawdown from  
-  **−28% → −20%** with stable risk-adjusted performance.
-
----
-
-## 🛠 Technical Stack
-
-**Languages**  
-Python · R · SQL · VBA
-
-**Python Stack**  
-NumPy · Pandas · SciPy · statsmodels · scikit-learn · PyTorch · QuantLib  
-
-**Risk & Portfolio Tools**  
-Backtesting · VaR/ES · Stress Testing · GARCH · Copulas · RMT · PCA  
-
-**Other**  
-Git · Bloomberg · PowerBI · LaTeX · MATLAB
-
----
-
-## 📚 Academic Background
-
-- **MSc Finance (Capital Markets)** — Frankfurt School  
-- **BSc Computing Mathematics (Dean’s List)** — City University of Hong Kong
-
----
-
-## 📫 Connect
-
-**GitHub:** https://github.com/Jialin-Eddie  
-**LinkedIn:** https://www.linkedin.com/in/link-Jialin-Zhao  
-
----
+[LinkedIn](https://www.linkedin.com/in/link-Jialin-Zhao)
