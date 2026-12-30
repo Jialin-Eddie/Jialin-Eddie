@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Agent Evolution Lab</title>
+<desc id="desc">Candidate generation, independent evaluation and reviewed knowledge support research, document and content workflows. Only reviewed development feedback returns to the next generation.</desc>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#34455b"/></pattern><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#76e4c4"/></marker></defs>
+<rect width="1200" height="650" rx="24" fill="#101e31"/><rect width="1200" height="650" rx="24" fill="url(#dots)"/>
+<text x="43" y="50" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#76e4c4">JIALIN ZHAO    /    RESEARCH ARCHITECTURE</text>
+<text x="41" y="105" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="0" fill="#fff">Agent Evolution Lab</text>
+<text x="805" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#b8cee6">SYSTEM DESIGN   /   ROADMAP</text>
+<rect x="42" y="145" width="342" height="166" rx="14" fill="#1a2f48" stroke="#405571"/>
+<text x="63" y="180" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1" fill="#76e4c4">01   /   OPTIMIZE</text>
+<text x="63" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#fff">Propose a change</text>
+<text x="63" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#cbe3ff">ReAPO   ·   GEPA</text>
+<text x="63" y="285" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#abc0d9">One hypothesis per run</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M384 228h30" marker-end="url(#arr)"/>
+<rect x="420" y="145" width="342" height="166" rx="14" fill="#1a2f48" stroke="#405571"/>
+<text x="441" y="180" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1" fill="#76e4c4">02   /   VALIDATE</text>
+<text x="441" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#fff">Test on unseen cases</text>
+<text x="441" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#cbe3ff">MADS   ·   ENRE Backtester</text>
+<text x="441" y="285" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#abc0d9">Freeze inputs and baselines</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M762 228h30" marker-end="url(#arr)"/>
+<rect x="798" y="145" width="342" height="166" rx="14" fill="#1a2f48" stroke="#405571"/>
+<text x="819" y="180" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1" fill="#76e4c4">03   /   REVIEW</text>
+<text x="819" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#fff">Keep approved lessons</text>
+<text x="819" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#cbe3ff">Quant Brain   ·   MCP</text>
+<text x="819" y="285" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#abc0d9">Human review before reuse</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M969 311v42H213v-36" marker-end="url(#arr)"/>
+<rect x="403" y="332" width="376" height="40" rx="14" fill="#10383e" stroke="#317d76"/>
+<text x="423" y="359" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="0" fill="#76e4c4">Only development feedback returns</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M600 373v51" marker-end="url(#arr)"/>
+<text x="42" y="414" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#bed4ed">APPLICATIONS</text>
+<rect x="42" y="431" width="342" height="92" rx="14" fill="#ecf4ff" stroke="#ecf4ff"/>
+<text x="62" y="467" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#11273e">Financial research</text>
+<text x="62" y="500" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#34516b">Gold   /   CAISO   /   Portfolio</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M213 523v32" marker-end="url(#arr)"/>
+<rect x="420" y="431" width="342" height="92" rx="14" fill="#ecf4ff" stroke="#ecf4ff"/>
+<text x="440" y="467" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#11273e">Documents &amp; knowledge</text>
+<text x="440" y="500" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#34516b">DocTranslate   /   Reader</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M591 523v32" marker-end="url(#arr)"/>
+<rect x="798" y="431" width="342" height="92" rx="14" fill="#ecf4ff" stroke="#ecf4ff"/>
+<text x="818" y="467" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#11273e">Content production</text>
+<text x="818" y="500" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#34516b">Video   /   Articles   /   Digests</text>
+<path fill="none" stroke="#76e4c4" stroke-width="2" d="M969 523v32" marker-end="url(#arr)"/>
+<rect x="42" y="561" width="1098" height="58" rx="14" fill="#10383e" stroke="#317d76"/>
+<text x="64" y="597" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5" fill="#76e4c4">PUBLIC EVIDENCE</text>
+<text x="305" y="597" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#f0fffa">Pinned source     /     Reproduction command     /     Findings     /     Limits</text>
+</svg>

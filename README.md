@@ -2,18 +2,33 @@
 
 **Agent Engineering · Quantitative Research · Model Validation**
 
-I build tools for quantitative research and agent workflows, with a focus on making decisions easy to trace and test. My background spans clearing-risk model validation, fixed-income portfolio research, and financial LLM evaluation.
+I build research tools that make it possible to trace a decision back to the data, code and assumptions behind it. My work spans clearing risk, fixed income and financial language model evaluation.
+
+[Project case studies](PORTFOLIO.md) · [Reproduce the checks](evidence/README.md) · [LinkedIn](https://www.linkedin.com/in/link-Jialin-Zhao)
+
+## Agent Evolution Lab
+
+![Agent Evolution Lab architecture with optimization, independent tests, reviewed memory and applications](assets/lab.svg)
+
+**Research question** · Can agents improve across tasks without learning the answers to their evaluations? I separate development feedback from held-out tests and keep a person in the loop for promoting lessons. The diagram maps the proposed system. ReAPO, GEPA and cross-framework comparisons are research directions.
+
+### What the tests found
+
+<!-- evidence:start -->
+**Gold** · 2/9 checks passed on the [baseline](https://github.com/Jialin-Eddie/gold-forecast-agent/tree/c28ad2efde685d46e3a40426ac47eb72b42ad006) and 9/9 on the [candidate](https://github.com/Jialin-Eddie/gold-forecast-agent/tree/5149c94bab2b28ef9d81d726cf3d12117fdd03d5). **DocTranslate** · [Two scripts](https://github.com/Jialin-Eddie/DocTranslate/tree/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78) blocked 1/3 injected faults. [Inspect every case](evidence/run.json).
+<!-- evidence:end -->
+
+A bearish forecast exposed a direction error. A missing translation page exposed a gap between detecting a warning and stopping a workflow. These are software checks on synthetic inputs. Forecast accuracy and full translation quality remain open.
 
 ## Selected projects
 
-| Project | What to inspect |
-| --- | --- |
-| **[Gold Forecast Agent](https://github.com/Jialin-Eddie/gold-forecast-agent)** | An observe-mode forecasting prototype with deterministic factor processing, typed researcher cards, a configurable probability router, and a human confirmation step for review lessons. The LLM researcher loop is pending. [Router tests](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/tests/test_router.py) |
-| **[Portfolio-Traditional-OIS](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS)** | Monthly equity signal research and benchmark-relative portfolio construction. The optimizer models factor exposure, tracking error, and tail risk, with explicit relaxation and benchmark fallback. [Optimizer](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS/blob/385d71fac8ecf4a0d1e361d9b5be26e9910c53ff/src/optimizer.py) |
-| **[Quant-Brain](https://github.com/Jialin-Eddie/quant-brain-public)** | A local MCP server for retrieving quantitative research notes and staging agent-suggested changes for human review. [Tool definitions](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/server.py) |
-| **[DocTranslate](https://github.com/Jialin-Eddie/DocTranslate)** | A resumable, multi-agent PDF translation workflow with bounded parallelism, page coverage checks, and targeted rework. Runs in a compatible workflow host. [Orchestration](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate.js) |
-
-[Read the project case studies](PORTFOLIO.md) for design decisions, verification, and current limitations.
+| Project | Engineering question | Inspect |
+| --- | --- | --- |
+| [Gold Forecast Agent](https://github.com/Jialin-Eddie/gold-forecast-agent) | Can a bearish vote turn bullish in aggregation? Can a retry erase a settled outcome? | [Regression suite](tools/gold_probe.py) |
+| [DocTranslate](https://github.com/Jialin-Eddie/DocTranslate) | What happens when a page marker survives but its text disappears? | [Fault injection](tools/document_probe.py) |
+| [Portfolio-Traditional-OIS](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS) | Which returns were actually observable at rebalance time? | [Timing audit](PORTFOLIO.md#portfolio-traditional-ois--benchmark-relative-equity-research) |
+| [Quant-Brain](https://github.com/Jialin-Eddie/quant-brain-public) | How can an agent propose a lesson without rewriting shared knowledge? | [MCP interface](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/server.py) |
+| [ENRE-Backtester](https://github.com/Jialin-Eddie/ENRE-Backtester) | Can an independent calculation catch scoring errors before comparing forecasts? | [Synthetic reference](tools/price_fixture.py) |
 
 ## Background
 

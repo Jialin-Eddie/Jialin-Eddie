@@ -1,30 +1,64 @@
-# Selected Engineering and Quantitative Research Projects
+# Engineering and research evidence
 
-**Jialin (Eddie) Zhao**
+[Profile](README.md) · [Reproduction environment](evidence/README.md) · [Raw regression results](evidence/run.json)
 
-| If you are reviewing for | Start here |
-| --- | --- |
-| Agent Engineering | [Quant-Brain](#quant-brain--a-local-mcp-knowledge-server) for tool interfaces and human review. [DocTranslate](#doctranslate--resumable-document-orchestration) for scheduling, retries, and recovery. |
-| Quantitative Research | [Portfolio-Traditional-OIS](#portfolio-traditional-ois--benchmark-relative-equity-research) for signal generation, portfolio construction, and validation of data timing. |
-| Model Validation | [Gold Forecast Agent](#gold-forecast-agent--reviewable-forecasting) for contract and probability checks. [Portfolio-Traditional-OIS](#portfolio-traditional-ois--benchmark-relative-equity-research) for a concrete look-ahead finding. |
+Each study records a specific version. Commands assume the named repository and its dependencies, or the profile root with the checkouts described in the reproduction guide. Counts describe the stated fixtures only.
+
+## Agent Evolution Lab
+
+| Field | Study design |
+|---|---|
+| Problem | An agent can appear to improve by memorizing review examples. |
+| Architecture | Propose one change, separate evaluation from development and require human approval for shared lessons. |
+| Benchmark | A planned comparison of fresh sessions, persistent sessions, supervised execution and delegated teams. |
+| Baseline | Fresh session with the same written handoff, tools and total budget. |
+| Result | Two public software probes are runnable. No ranking of agent architectures has been established. |
+| Reproduce | `python tools/benchmark.py old current doc` |
+| Evidence | [Test harness](tools/benchmark.py) · [Promotion policy](evidence/README.md) |
+
+Freeze equal budgets and input versions. Keep first submissions, retries and failures. Compare useful deliveries per cost and recurrence of prior mistakes. Evaluate repeated trajectories, keeping correlated rounds together. Use a fresh holdout after opening an evaluation set.
 
 ## Gold Forecast Agent — Reviewable forecasting
 
-**Problem.** A multi-source forecast should retain enough evidence to review the inputs, researcher judgments, and aggregation separately after the outcome is known.
-
-**Implemented.** A Python CLI fetches factor series and spot gold and saves a dated SQLite snapshot. Pydantic cards cap key arguments at three and require an invalidation trigger. The router weights supplied cards, excludes abstentions, and shrinks directional conviction toward 50% on disagreement. SQLite records can retain the source cards alongside predictions. The reviewer stages tagged reflections and requires a confirmed status before saving them through its write method.
+| Field | Review |
+|---|---|
+| Problem | Does a bearish view stay bearish, and can retries destroy outcomes? |
+| Architecture | Typed cards, deterministic weights and SQLite inserts. |
+| Benchmark | Nine synthetic router and write-path checks, same probe on both commits. |
+| Baseline | c28ad2e passed only the bullish and all-abstain controls. |
+| Result | 5149c94 passed nine. A 70% bearish card now gives 30% up. A colliding write fails and preserves the settled row. Forecast skill remains unmeasured. |
+| Reproduce | `PYTHONPATH=current/src python tools/gold_probe.py -v` |
+| Evidence | [Source change](https://github.com/Jialin-Eddie/gold-forecast-agent/pull/1) · [Next experiment](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/5149c94bab2b28ef9d81d726cf3d12117fdd03d5/docs/experiments/G26.md) · [Per-test results](evidence/run.json) |
 
 **Design decision.** Keep factor computation and probability aggregation in callable deterministic functions. The language-model layer is designed to supply judgment within a typed contract, so the numerical path and contract can be tested before connecting a model.
 
-**Verification and scope.** All 13 repository tests passed locally across factor calculations, router behavior, and contracts. Two additional probes surfaced gaps. Reusing a prediction ID can overwrite its payload and clear previously recorded outcome fields. A single bearish card at 70% produced `p_up=0.70` and `p_down=0.30`, so the output fields need a direction-specific regression test. The CLI's research orchestration raises until an LLM runtime is wired. The router takes scenario quantiles as inputs. Scheduled reconciliation and calibration remain roadmap work.
+## DocTranslate — Resumable document orchestration
 
-**Source.** [CLI](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/src/gold_agent/cli.py) · [Card schema](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/src/gold_agent/schemas.py) · [Router](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/src/gold_agent/agents/router.py) · [SQLite writes](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/src/gold_agent/memory/db.py) · [Reviewer](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/src/gold_agent/agents/reviewer.py) · [Architecture decision](https://github.com/Jialin-Eddie/gold-forecast-agent/blob/c28ad2efde685d46e3a40426ac47eb72b42ad006/docs/decisions/ADR-01-hybrid-architecture.md)
+| Field | Review |
+|---|---|
+| Problem | Can missing text survive structural checks? |
+| Architecture | Page extraction, chunk manifest, coverage and QA scripts. |
+| Benchmark | One six-page synthetic PDF, three chunks, one clean control and three mutations. |
+| Baseline | The unchanged scripts at 3e9732c with fixed translated text. |
+| Result | Missing chunk blocked. Blank body with marker and a reversed prohibition both exited successfully. No model QA was run. |
+| Reproduce | `python tools/document_probe.py doc` |
+| Evidence | [Fixture](tools/document_probe.py) · [Exit codes](evidence/run.json) |
+
+**Design decision.** Use deterministic checks for page coverage and patch anchors. Use agent judgment for translation and sampled review. This makes incomplete output visible and keeps localized corrections from triggering unnecessary full-chunk reruns.
+
+**Source.** [Host workflow](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate.js) · [Coverage checker](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate/scripts/check_coverage.py) · [Patch validation](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate/scripts/apply_patches.py)
 
 ## Portfolio-Traditional-OIS — Benchmark-relative equity research
 
-**Problem.** Convert equity signals into long-only weights while controlling where active risk comes from.
-
-**Implemented.** The signal code combines traditional and option-implied features with an expanding-window XGBoost workflow. CVXPY converts estimated returns into weights subject to position and factor-exposure limits, a benchmark-relative tracking-error budget, and a historical-scenario CVaR constraint when sufficient observations exist. A separate robustness module estimates signal sensitivity and transaction-cost drag.
+| Field | Review |
+|---|---|
+| Problem | Are next-month labels entering current risk estimates? |
+| Architecture | Expanding signals, CVXPY constraints and benchmark fallback. |
+| Benchmark | Five synthetic checks at 385d71f. A separate source review traced label timing. |
+| Baseline | Current rebalance-month cutoff. An availability-aligned comparison remains pending. |
+| Result | The synthetic tests do not rule out unavailable forward returns. Performance claims are withheld. |
+| Reproduce | `python -m pytest -q tests/test_cvar_drawdown.py` |
+| Evidence | [Scenario tests](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS/blob/385d71fac8ecf4a0d1e361d9b5be26e9910c53ff/tests/test_cvar_drawdown.py) · [Optimizer inputs](https://github.com/Jialin-Eddie/Portfolio-Traditional-OIS/blob/385d71fac8ecf4a0d1e361d9b5be26e9910c53ff/main.py#L133-L149) |
 
 **Design decision.** When the optimizer cannot solve under the initial limits, it warns and tries a defined sequence of looser CVaR and tracking-error constraints. If all attempts fail, it returns benchmark weights. Separate checks report weight bounds, benchmark-relative factor exposure, and realized relative drawdown after weights are constructed.
 
@@ -34,28 +68,28 @@
 
 ## Quant-Brain — A local MCP knowledge server
 
-**Problem.** Reuse research checks across agent sessions while giving a human control over what enters the curated knowledge base.
-
-**Implemented.** A FastMCP server exposes retrieval over Markdown entries and resource templates via stdio. The search code indexes YAML metadata and ranks keyword matches. The suggestion flow writes reviewable drafts to a local pending queue. The repository also contains standalone quantitative diagnostics.
+| Field | Review |
+|---|---|
+| Problem | How can suggestions be reviewed before promotion? |
+| Architecture | FastMCP, Markdown retrieval and a local review queue. |
+| Benchmark | Earlier local initialization, retrieval and synthetic draft smoke check. |
+| Baseline | Server startup using the declared dependency range. |
+| Result | Prior review recorded MCP 1.30.0 working and a 2.x startup failure. No archived latency or retrieval benchmark. |
+| Reproduce | `python mcp-server/server.py` |
+| Evidence | [Server](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/server.py) · Startup only. Full client replay pending. |
 
 **Design decision.** Separate lookup from proposed changes. A client can retrieve existing guidance or submit a draft, while promotion into the curated library remains a manual step.
 
-**Verification and scope.** A local stdio smoke test initialized a client, retrieved a benchmark-related note, and wrote a synthetic suggestion to the pending queue. The repo's dependency range admits MCP 2.x, which failed to start the current FastMCP entry point in local verification. The working smoke test used MCP 1.30.0.
-
 **Source.** [Server tools](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/server.py) · [Search](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/search.py) · [Storage](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/mcp-server/storage.py) · [Dependencies](https://github.com/Jialin-Eddie/quant-brain-public/blob/8e6ce04ab17440c5df7cd238b0db7f14c1d0ab82/requirements.txt)
-
-## DocTranslate — Resumable document orchestration
-
-**Problem.** A failed translation chunk should be recoverable without restarting a long document. Terminology corrections should be traceable to specific text.
-
-**Implemented.** A host workflow dispatches page-addressable chunks with bounded concurrency and retries. It checks coverage before assembly and routes review findings into targeted text patches or chunk rework. Python helpers check expected page markers and validate patch anchors against existing text before writing.
-
-**Design decision.** Use deterministic checks for page coverage and patch anchors. Use agent judgment for translation and sampled review. This makes incomplete output visible and keeps localized corrections from triggering unnecessary full-chunk reruns.
-
-**Verification and scope.** Synthetic fixtures verified missing-page detection, rejection of an invalid patch batch without file writes, and successful application of a valid patch. The agent workflow requires a compatible host and was not run end to end in this review. Coverage confirms marker presence, and quality review is sampled.
-
-**Source.** [Host workflow](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate.js) · [Coverage checker](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate/scripts/check_coverage.py) · [Patch validation](https://github.com/Jialin-Eddie/DocTranslate/blob/3e9732c7dd3db8b98715cadf3b0ebce219fb3a78/.claude/workflows/pdf-translate/scripts/apply_patches.py)
 
 ## ENRE-Backtester — Design note
 
-The public repository proposes separating strategy development from independent validation, with scenario tests, loss analysis, and parameter sensitivity checks on the validation side. The reviewed public snapshot contains a README and license. This is an architecture proposal. [Public design note](https://github.com/Jialin-Eddie/ENRE-Backtester/blob/cf1c38266758fda7a990f1ba178082e021898a45/README.md)
+| Field | Review |
+|---|---|
+| Problem | Can four electricity metrics be checked independently? |
+| Architecture | Standalone Python arithmetic fixture in this profile. |
+| Benchmark | Four hand-checkable rows, a 48-hour extension and two clock-change day lengths. |
+| Baseline | Strict two-tail classification, fixed 168-hour history and a 90% interval. |
+| Result | Four-row MAE 16.25, RMSE 23.84848, F1 0.5 and Winkler 57.75. Internal reference only. No strategy or competition performance. |
+| Reproduce | `python tools/price_fixture.py` |
+| Evidence | [Arithmetic](tools/price_fixture.py) · [Design note](https://github.com/Jialin-Eddie/ENRE-Backtester/tree/cf1c38266758fda7a990f1ba178082e021898a45) · Run in a fresh checkout, emits three fixture CSVs. |
