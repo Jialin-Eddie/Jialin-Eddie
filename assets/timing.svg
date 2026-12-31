@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" aria-labelledby="title desc">
+<title id="title">A four-point gap in the same portfolio loss</title>
+<desc id="desc">In a synthetic ten-stock portfolio, future information lowered one August weight from 20 to 13.33 percent. The September loss appeared to be 8 percent. Correct timing restores a 12 percent loss.</desc>
+<rect width="960" height="361" rx="12" fill="#102435"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f3f7fa">
+<g font-size="17" font-weight="bold" letter-spacing="2" fill="#79ddcc">
+<text x="35" y="40">MODEL VALIDATION</text>
+<text x="925" y="40" text-anchor="end">SYNTHETIC TEST</text>
+</g>
+<text x="34" y="88" font-size="35" font-weight="bold">How future data hid a third of the loss</text>
+<text x="35" y="124" font-size="21" fill="#c8d9e4">Ten stocks. One falls 60% in September. The other nine are flat.</text>
+<path d="M35 149H925 M35 298H925" stroke="#3d5466"/>
+<g fill="#b3cbd9" font-size="17" font-weight="bold">
+<text x="35" y="181">RISK INPUTS</text>
+<text x="412" y="181" text-anchor="end">AUG WEIGHT</text>
+<text x="925" y="181" text-anchor="end">SEP PORTFOLIO RETURN</text>
+</g>
+<g font-size="22">
+<text x="35" y="222">Includes future loss</text>
+<text x="412" y="222" text-anchor="end">13.33%</text>
+<text x="35" y="272">Observed data only</text>
+<text x="412" y="272" text-anchor="end">20.00%</text>
+</g>
+<path d="M476 196V284" stroke="#7996a9" stroke-width="2"/>
+<rect x="476" y="202" width="216" height="23" fill="#f1b376"/>
+<rect x="476" y="252" width="324" height="23" fill="#65d6c1"/>
+<g text-anchor="end" font-weight="bold" font-size="28">
+<text x="925" y="223" fill="#f1b376">−8%</text>
+<text x="925" y="273" fill="#65d6c1">−12%</text>
+</g>
+<text x="35" y="336" font-size="20" fill="#c8d9e4">The signal stays fixed. Only the date cutoff for the risk model changes.</text>
+</g></svg>
