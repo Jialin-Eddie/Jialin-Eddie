@@ -4,7 +4,7 @@
 
 I separate three questions in a research review. What was observable when the decision was made? Which output should change if an input changes? Which result would invalidate the claim?
 
-[Agent forecasts](#agent-forecasts) · [Equities](#equity-risk) · [ETFs](#market-data) · [Credit](#credit-risk) · [Electricity](#electricity-prices) · [Documents](#document-workflows) · [Memory](#research-memory)
+[Agent forecasts](#agent-forecasts) · [Equities](#equity-risk) · [ETFs](#market-data) · [Execution](#trade-execution) · [Credit](#credit-risk) · [Electricity](#electricity-prices) · [Documents](#document-workflows) · [Memory](#research-memory)
 
 ## Agent forecasts
 
@@ -37,6 +37,26 @@ Run `python -m tests.test_risk_timing` in the [equity project](https://github.co
 **A one-day execution lag cannot repair a price already copied from the future.** In a five-ETF panel, I changed one first quote from 100 to 125. Each leading gap was tested once per asset. Before the change, backward filling rewrote 5 × (1 + 2 + 5 + 10) = 90 earlier cells. The [loader](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/9351ae8ca5acf42cca00ba872b5a28e06c2efd30/src/data/loader.py) now leaves leading gaps unfilled on retained dates.
 
 Run `python -m unittest tests.test_data.test_loader -v` in the [multi-asset project](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/9351ae8ca5acf42cca00ba872b5a28e06c2efd30/README.md). [Tests](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/9351ae8ca5acf42cca00ba872b5a28e06c2efd30/tests/test_data/test_loader.py) also cover duplicate dates and truncation. A forward-filled quote can still be stale. A trading simulation must check whether an order could actually execute.
+
+## Trade execution
+
+**A weekly backtest made no scheduled trades in 2024.** The [old engine](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/566f2577d5742d818a927ff6859cf15a7f660079/src/backtest/engine.py) looked for Sundays. Its monthly rule also missed any month that opened on a weekend or holiday. I changed the rule to the first observed session of each period.
+
+![The monthly rule skipped January, June, September and December. The corrected dates were January 2, June 3, September 3 and December 2.](assets/sessions.svg)
+
+**How I counted trades.** I used the [2024 NYSE calendar and synthetic baskets](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/b17de49ac47ed1c8b8ccb45a91346d11b6cbc03a/tests/test_session_schedule.py) with flat prices. Each day had a different target, so every scheduled rebalance caused turnover. Two prior sessions kept the initial purchase outside the count. Each of four paths went from 0 to **53 weekly trades**, from 8 to **12 monthly trades** and stayed at **252 daily trades**. December 30 starts ISO week 1 of 2025 and falls inside the calendar year under review.
+
+**What changed in the ledger?** I gave two assets equal weights and let one gain 20% while the other stayed flat. Restoring equal weights the next day required trading **1/11 of portfolio value** across both legs. The old engine charged nothing. [Reconcile the holdings](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/b17de49ac47ed1c8b8ccb45a91346d11b6cbc03a/tests/test_settled_weights.py)
+
+**Could a later shock change the bill?** Adding 60 volatile sessions used to change the fee on a 7% shock day from 18.32 to 5 basis points. I restricted both the volatility estimate and its reference median to prior closes. The fee is now 5 basis points on the shock day and 18.32 the following day in both samples. [Check the ten-day calculation and the separate entry and exit test](https://github.com/Jialin-Eddie/Multi-Asset-Strategy/blob/b17de49ac47ed1c8b8ccb45a91346d11b6cbc03a/tests/test_cost_timing.py)
+
+Run these checks from the multi-asset repository with its dependencies and pytest installed.
+
+```bash
+python -m pytest -q tests/test_session_schedule.py tests/test_settled_weights.py tests/test_cost_timing.py
+```
+
+A missing price row can still look like a holiday. The tests check accounting and timing. They do not establish executable fills or historical returns.
 
 ## Credit risk
 

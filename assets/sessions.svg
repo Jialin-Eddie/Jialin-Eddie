@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" aria-labelledby="title desc">
+<title id="title">Four missing monthly rebalances</title>
+<desc id="desc">The old calendar rule missed January, June, September and December. Using the first trading session restored January 2, June 3, September 3 and December 2. All other months started on day one.</desc>
+<rect width="960" height="328" rx="12" fill="#102435"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f3f7fa">
+<g font-size="17" font-weight="bold" letter-spacing="2" fill="#79ddcc">
+<text x="32" y="40">EXECUTION AUDIT</text>
+<text x="928" y="40" text-anchor="end">NYSE  /  2024</text>
+</g>
+<text x="32" y="88" font-size="35" font-weight="bold">The calendar rule missed four monthly trades</text>
+<g font-size="21">
+<text x="32" y="181">Calendar day 1</text>
+<text x="32" y="239">First session</text>
+</g>
+<g text-anchor="middle" font-size="21">
+<text x="238" y="133" fill="#bbcbd7">Jan</text>
+<rect x="212" y="151" width="52" height="46" rx="5" fill="#673929"/>
+<text x="238" y="182" font-weight="bold" font-size="24" fill="#ffceab">–</text>
+<rect x="212" y="209" width="52" height="46" rx="5" fill="#185854"/>
+<text x="238" y="240" font-weight="bold" font-size="24" fill="#9ef6df">2</text>
+<text x="298" y="133" fill="#bbcbd7">Feb</text>
+<rect x="272" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="298" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="272" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="298" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="358" y="133" fill="#bbcbd7">Mar</text>
+<rect x="332" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="358" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="332" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="358" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="418" y="133" fill="#bbcbd7">Apr</text>
+<rect x="392" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="418" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="392" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="418" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="478" y="133" fill="#bbcbd7">May</text>
+<rect x="452" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="478" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="452" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="478" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="538" y="133" fill="#bbcbd7">Jun</text>
+<rect x="512" y="151" width="52" height="46" rx="5" fill="#673929"/>
+<text x="538" y="182" font-weight="bold" font-size="24" fill="#ffceab">–</text>
+<rect x="512" y="209" width="52" height="46" rx="5" fill="#185854"/>
+<text x="538" y="240" font-weight="bold" font-size="24" fill="#9ef6df">3</text>
+<text x="598" y="133" fill="#bbcbd7">Jul</text>
+<rect x="572" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="598" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="572" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="598" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="658" y="133" fill="#bbcbd7">Aug</text>
+<rect x="632" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="658" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="632" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="658" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="718" y="133" fill="#bbcbd7">Sep</text>
+<rect x="692" y="151" width="52" height="46" rx="5" fill="#673929"/>
+<text x="718" y="182" font-weight="bold" font-size="24" fill="#ffceab">–</text>
+<rect x="692" y="209" width="52" height="46" rx="5" fill="#185854"/>
+<text x="718" y="240" font-weight="bold" font-size="24" fill="#9ef6df">3</text>
+<text x="778" y="133" fill="#bbcbd7">Oct</text>
+<rect x="752" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="778" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="752" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="778" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="838" y="133" fill="#bbcbd7">Nov</text>
+<rect x="812" y="151" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="838" y="182" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<rect x="812" y="209" width="52" height="46" rx="5" fill="#213a4d"/>
+<text x="838" y="240" font-weight="bold" font-size="24" fill="#d4e3ec">1</text>
+<text x="898" y="133" fill="#bbcbd7">Dec</text>
+<rect x="872" y="151" width="52" height="46" rx="5" fill="#673929"/>
+<text x="898" y="182" font-weight="bold" font-size="24" fill="#ffceab">–</text>
+<rect x="872" y="209" width="52" height="46" rx="5" fill="#185854"/>
+<text x="898" y="240" font-weight="bold" font-size="24" fill="#9ef6df">2</text>
+</g>
+<text x="32" y="299" font-size="19" fill="#bbcbd7">Numbers mark the day of the month. A dash marks a missed trade. Prices are synthetic.</text>
+</g>
+</svg>
