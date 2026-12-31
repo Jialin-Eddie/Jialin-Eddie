@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "test_all_abstain": "ok",
+    "test_bearish": "FAIL",
+    "test_bullish": "ok",
+    "test_duplicate_vote": "FAIL",
+    "test_prediction_collision": "FAIL",
+    "test_snapshot_collision": "FAIL",
+    "test_split_bearish": "FAIL",
+    "test_wrong_horizon": "FAIL",
+    "test_zero_weight_cannot_trigger_shrink": "FAIL"
+  },
+  "candidate": {
+    "test_all_abstain": "ok",
+    "test_bearish": "ok",
+    "test_bullish": "ok",
+    "test_duplicate_vote": "ok",
+    "test_prediction_collision": "ok",
+    "test_snapshot_collision": "ok",
+    "test_split_bearish": "ok",
+    "test_wrong_horizon": "ok",
+    "test_zero_weight_cannot_trigger_shrink": "ok"
+  },
+  "commits": [
+    "c28ad2efde685d46e3a40426ac47eb72b42ad006",
+    "c33b59b34b40bd0e71d088e88db515b2674bbc82",
+    "3e9732c7dd3db8b98715cadf3b0ebce219fb3a78"
+  ],
+  "document_exit_codes": {
+    "clean": [
+      0,
+      0
+    ],
+    "empty": [
+      0,
+      0
+    ],
+    "missing": [
+      2,
+      2
+    ],
+    "reverse": [
+      0,
+      0
+    ]
+  },
+  "suite_sha256": {
+    "benchmark.py": "3403a36f8a780261d0adb5d21d072d6b7679f241f8c756f5a94158ec9abad198",
+    "document_probe.py": "aa4abc8c5cf80f5a07ebadd48a922e0a4337ca8eaa8df6965fd9a436e1d2fb96",
+    "gold_probe.py": "868cb93e81bce707fc3b0c7e9222990b47887b45001a1729e71663a3402579a6"
+  }
+}

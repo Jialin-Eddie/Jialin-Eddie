@@ -1,0 +1,42 @@
+name: Propose portfolio evidence
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare isolated public checkouts
+        run: |
+          python -m pip install pydantic==2.13.4 PyYAML==6.0.3 PyMuPDF==1.26.6 python-docx==1.2.0
+          git clone -q https://github.com/Jialin-Eddie/gold-forecast-agent.git current
+          git -C current worktree add --detach ../old c28ad2efde685d46e3a40426ac47eb72b42ad006
+          git clone -q --depth=1 https://github.com/Jialin-Eddie/DocTranslate.git doc
+      - name: Run fixed probes and generate a proposal
+        run: |
+          python tools/test_propose.py
+          python tools/benchmark.py old current doc > measured.json
+          python tools/propose.py measured.json > review.patch
+          if test -s review.patch; then
+            echo "Review the evidence diff before opening a profile PR." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Evidence unchanged." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-review
+          path: |
+            measured.json
+            review.patch
+          retention-days: 14

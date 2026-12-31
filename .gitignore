@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/old/
+/current/
+/doc/
+/measured.json
+/review.patch
+/history.csv
+/public4.csv
+/public48.csv
