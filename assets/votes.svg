@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248" width="960" height="248" role="img" aria-labelledby="title desc">
+<title id="title">Gold forecast router · 52 synthetic scenarios</title>
+<desc id="desc">Each mark is a vote combination. Crosses mark incorrect probabilities and circles mark correct ones. The original router missed 12 of 26 weekly and 12 of 26 monthly cases. The corrected router missed none.</desc>
+<rect width="960" height="248" rx="13" fill="#eef4f6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#102a3c">
+<g font-size="22" letter-spacing="1" font-weight="bold">
+<text x="30" y="39">ROUTER</text>
+<text x="208" y="39">ONE WEEK</text>
+<text x="520" y="39">ONE MONTH</text>
+<text x="928" y="38" text-anchor="end">ERRORS</text>
+</g>
+<path d="M30 54H930 M30 190H930" stroke="#c6d7df" stroke-width="1.5"/>
+<text x="30" y="99" font-size="28" font-weight="bold">Original</text>
+<text x="928" y="100" font-size="33" font-weight="bold" text-anchor="end" fill="#a93e23">24 / 52</text>
+<g id="old-1w">
+<path d="M211 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M232 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M253 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M274 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M295 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M316 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M337 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M358 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="384" cy="79" r="6.6" fill="#148478"/>
+<path d="M400 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M421 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M442 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M463 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="216" cy="101" r="6.6" fill="#148478"/>
+<circle cx="237" cy="101" r="6.6" fill="#148478"/>
+<circle cx="258" cy="101" r="6.6" fill="#148478"/>
+<circle cx="279" cy="101" r="6.6" fill="#148478"/>
+<circle cx="300" cy="101" r="6.6" fill="#148478"/>
+<circle cx="321" cy="101" r="6.6" fill="#148478"/>
+<circle cx="342" cy="101" r="6.6" fill="#148478"/>
+<circle cx="363" cy="101" r="6.6" fill="#148478"/>
+<circle cx="384" cy="101" r="6.6" fill="#148478"/>
+<circle cx="405" cy="101" r="6.6" fill="#148478"/>
+<circle cx="426" cy="101" r="6.6" fill="#148478"/>
+<circle cx="447" cy="101" r="6.6" fill="#148478"/>
+<circle cx="468" cy="101" r="6.6" fill="#148478"/>
+</g>
+<g id="old-1m">
+<path d="M523 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M544 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M565 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M586 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M607 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="633" cy="79" r="6.6" fill="#148478"/>
+<path d="M649 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="675" cy="79" r="6.6" fill="#148478"/>
+<circle cx="696" cy="79" r="6.6" fill="#148478"/>
+<path d="M712 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M733 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="759" cy="79" r="6.6" fill="#148478"/>
+<path d="M775 74l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="528" cy="101" r="6.6" fill="#148478"/>
+<circle cx="549" cy="101" r="6.6" fill="#148478"/>
+<circle cx="570" cy="101" r="6.6" fill="#148478"/>
+<circle cx="591" cy="101" r="6.6" fill="#148478"/>
+<path d="M607 96l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<path d="M628 96l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="654" cy="101" r="6.6" fill="#148478"/>
+<path d="M670 96l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<circle cx="696" cy="101" r="6.6" fill="#148478"/>
+<circle cx="717" cy="101" r="6.6" fill="#148478"/>
+<circle cx="738" cy="101" r="6.6" fill="#148478"/>
+<circle cx="759" cy="101" r="6.6" fill="#148478"/>
+<circle cx="780" cy="101" r="6.6" fill="#148478"/>
+</g>
+<text x="30" y="163" font-size="28" font-weight="bold">Corrected</text>
+<text x="928" y="164" font-size="33" font-weight="bold" text-anchor="end" fill="#006b61">0 / 52</text>
+<g id="current-1w">
+<circle cx="216" cy="143" r="6.6" fill="#148478"/>
+<circle cx="237" cy="143" r="6.6" fill="#148478"/>
+<circle cx="258" cy="143" r="6.6" fill="#148478"/>
+<circle cx="279" cy="143" r="6.6" fill="#148478"/>
+<circle cx="300" cy="143" r="6.6" fill="#148478"/>
+<circle cx="321" cy="143" r="6.6" fill="#148478"/>
+<circle cx="342" cy="143" r="6.6" fill="#148478"/>
+<circle cx="363" cy="143" r="6.6" fill="#148478"/>
+<circle cx="384" cy="143" r="6.6" fill="#148478"/>
+<circle cx="405" cy="143" r="6.6" fill="#148478"/>
+<circle cx="426" cy="143" r="6.6" fill="#148478"/>
+<circle cx="447" cy="143" r="6.6" fill="#148478"/>
+<circle cx="468" cy="143" r="6.6" fill="#148478"/>
+<circle cx="216" cy="165" r="6.6" fill="#148478"/>
+<circle cx="237" cy="165" r="6.6" fill="#148478"/>
+<circle cx="258" cy="165" r="6.6" fill="#148478"/>
+<circle cx="279" cy="165" r="6.6" fill="#148478"/>
+<circle cx="300" cy="165" r="6.6" fill="#148478"/>
+<circle cx="321" cy="165" r="6.6" fill="#148478"/>
+<circle cx="342" cy="165" r="6.6" fill="#148478"/>
+<circle cx="363" cy="165" r="6.6" fill="#148478"/>
+<circle cx="384" cy="165" r="6.6" fill="#148478"/>
+<circle cx="405" cy="165" r="6.6" fill="#148478"/>
+<circle cx="426" cy="165" r="6.6" fill="#148478"/>
+<circle cx="447" cy="165" r="6.6" fill="#148478"/>
+<circle cx="468" cy="165" r="6.6" fill="#148478"/>
+</g>
+<g id="current-1m">
+<circle cx="528" cy="143" r="6.6" fill="#148478"/>
+<circle cx="549" cy="143" r="6.6" fill="#148478"/>
+<circle cx="570" cy="143" r="6.6" fill="#148478"/>
+<circle cx="591" cy="143" r="6.6" fill="#148478"/>
+<circle cx="612" cy="143" r="6.6" fill="#148478"/>
+<circle cx="633" cy="143" r="6.6" fill="#148478"/>
+<circle cx="654" cy="143" r="6.6" fill="#148478"/>
+<circle cx="675" cy="143" r="6.6" fill="#148478"/>
+<circle cx="696" cy="143" r="6.6" fill="#148478"/>
+<circle cx="717" cy="143" r="6.6" fill="#148478"/>
+<circle cx="738" cy="143" r="6.6" fill="#148478"/>
+<circle cx="759" cy="143" r="6.6" fill="#148478"/>
+<circle cx="780" cy="143" r="6.6" fill="#148478"/>
+<circle cx="528" cy="165" r="6.6" fill="#148478"/>
+<circle cx="549" cy="165" r="6.6" fill="#148478"/>
+<circle cx="570" cy="165" r="6.6" fill="#148478"/>
+<circle cx="591" cy="165" r="6.6" fill="#148478"/>
+<circle cx="612" cy="165" r="6.6" fill="#148478"/>
+<circle cx="633" cy="165" r="6.6" fill="#148478"/>
+<circle cx="654" cy="165" r="6.6" fill="#148478"/>
+<circle cx="675" cy="165" r="6.6" fill="#148478"/>
+<circle cx="696" cy="165" r="6.6" fill="#148478"/>
+<circle cx="717" cy="165" r="6.6" fill="#148478"/>
+<circle cx="738" cy="165" r="6.6" fill="#148478"/>
+<circle cx="759" cy="165" r="6.6" fill="#148478"/>
+<circle cx="780" cy="165" r="6.6" fill="#148478"/>
+</g>
+<g font-size="23">
+<path d="M31 215l10 10m0 -10l-10 10" stroke="#be4f30" stroke-linecap="round" stroke-width="3.9"/>
+<text x="54" y="227">Mismatch</text>
+<circle cx="202" cy="220" r="6.6" fill="#148478"/>
+<text x="220" y="227">Match</text>
+<text x="930" y="227" text-anchor="end" fill="#445c6e">One mark per vote combination</text>
+</g></g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-labelledby="title desc">
+<title id="title">Jialin Zhao</title>
+<desc id="desc">Quantitative research, AI agents and model validation. A decorative field of curved lines fills the right margin.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".2">
+    <stop stop-color="#0b1b2a"/><stop offset=".63" stop-color="#0c2739"/><stop offset="1" stop-color="#0b2137"/>
+  </linearGradient>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="458" y1="0" x2="985" y2="145">
+    <stop stop-color="#59bcb9" stop-opacity="0"/><stop offset=".33" stop-color="#50bdb8"/><stop offset=".63" stop-color="#8cf3d3"/><stop offset="1" stop-color="#80bbec"/>
+  </linearGradient>
+  <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="468" y1="50" x2="940" y2="50">
+    <stop stop-color="#6fb7d9" stop-opacity="0"/><stop offset=".44" stop-color="#82a7d4"/><stop offset=".83" stop-color="#f4cc97"/><stop offset="1" stop-color="#f1bc81"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="224" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="224" fill="url(#bg)"/>
+<g stroke="#c2e7f9" stroke-width=".65" opacity=".10">
+<path d="M496 0v224"/>
+<path d="M536 0v224"/>
+<path d="M576 0v224"/>
+<path d="M616 0v224"/>
+<path d="M656 0v224"/>
+<path d="M696 0v224"/>
+<path d="M736 0v224"/>
+<path d="M776 0v224"/>
+<path d="M816 0v224"/>
+<path d="M856 0v224"/>
+<path d="M896 0v224"/>
+<path d="M936 0v224"/>
+<path d="M472 32H960"/>
+<path d="M472 72H960"/>
+<path d="M472 112H960"/>
+<path d="M472 152H960"/>
+<path d="M472 192H960"/>
+</g>
+<g fill="none" stroke="url(#ink)" stroke-width="1.3">
+<path d="M380 160.0 C550 180.0 616.0 -70.0 740.0 74.0 S927 232.0 1030 -66.0" opacity="0.93"/>
+<path d="M380 162.7 C550 177.9 617.5 -66.2 741.7 77.7 S927 230.7 1030 -66.6" opacity="0.93"/>
+<path d="M380 165.5 C550 175.8 619.1 -62.4 743.4 81.4 S927 229.4 1030 -67.2" opacity="0.92"/>
+<path d="M380 168.2 C550 173.6 620.6 -58.5 745.1 85.1 S927 228.1 1030 -67.8" opacity="0.90"/>
+<path d="M380 170.9 C550 171.5 622.2 -54.7 746.8 88.8 S927 226.8 1030 -68.4" opacity="0.88"/>
+<path d="M380 173.6 C550 169.4 623.7 -50.9 748.5 92.5 S927 225.5 1030 -69.0" opacity="0.86"/>
+<path d="M380 176.4 C550 167.3 625.3 -47.1 750.2 96.2 S927 224.2 1030 -69.6" opacity="0.83"/>
+<path d="M380 179.1 C550 165.2 626.8 -43.3 751.9 99.9 S927 222.9 1030 -70.2" opacity="0.80"/>
+<path d="M380 181.8 C550 163.0 628.4 -39.5 753.6 103.6 S927 221.6 1030 -70.8" opacity="0.76"/>
+<path d="M380 184.5 C550 160.9 629.9 -35.6 755.3 107.3 S927 220.3 1030 -71.5" opacity="0.73"/>
+<path d="M380 187.3 C550 158.8 631.5 -31.8 757.0 111.0 S927 219.0 1030 -72.1" opacity="0.70"/>
+<path d="M380 190.0 C550 156.7 633.0 -28.0 758.7 114.7 S927 217.7 1030 -72.7" opacity="0.67"/>
+<path d="M380 192.7 C550 154.5 634.5 -24.2 760.4 118.4 S927 216.4 1030 -73.3" opacity="0.64"/>
+<path d="M380 195.5 C550 152.4 636.1 -20.4 762.1 122.1 S927 215.1 1030 -73.9" opacity="0.62"/>
+<path d="M380 198.2 C550 150.3 637.6 -16.5 763.8 125.8 S927 213.8 1030 -74.5" opacity="0.60"/>
+<path d="M380 200.9 C550 148.2 639.2 -12.7 765.5 129.5 S927 212.5 1030 -75.1" opacity="0.59"/>
+<path d="M380 203.6 C550 146.1 640.7 -8.9 767.2 133.2 S927 211.2 1030 -75.7" opacity="0.58"/>
+<path d="M380 206.4 C550 143.9 642.3 -5.1 768.8 136.8 S927 209.8 1030 -76.3" opacity="0.58"/>
+<path d="M380 209.1 C550 141.8 643.8 -1.3 770.5 140.5 S927 208.5 1030 -76.9" opacity="0.59"/>
+<path d="M380 211.8 C550 139.7 645.4 2.5 772.2 144.2 S927 207.2 1030 -77.5" opacity="0.60"/>
+<path d="M380 214.5 C550 137.6 646.9 6.4 773.9 147.9 S927 205.9 1030 -78.1" opacity="0.62"/>
+<path d="M380 217.3 C550 135.5 648.5 10.2 775.6 151.6 S927 204.6 1030 -78.7" opacity="0.64"/>
+<path d="M380 220.0 C550 133.3 650.0 14.0 777.3 155.3 S927 203.3 1030 -79.3" opacity="0.67"/>
+<path d="M380 222.7 C550 131.2 651.5 17.8 779.0 159.0 S927 202.0 1030 -79.9" opacity="0.70"/>
+<path d="M380 225.5 C550 129.1 653.1 21.6 780.7 162.7 S927 200.7 1030 -80.5" opacity="0.73"/>
+<path d="M380 228.2 C550 127.0 654.6 25.5 782.4 166.4 S927 199.4 1030 -81.2" opacity="0.76"/>
+<path d="M380 230.9 C550 124.8 656.2 29.3 784.1 170.1 S927 198.1 1030 -81.8" opacity="0.80"/>
+<path d="M380 233.6 C550 122.7 657.7 33.1 785.8 173.8 S927 196.8 1030 -82.4" opacity="0.83"/>
+<path d="M380 236.4 C550 120.6 659.3 36.9 787.5 177.5 S927 195.5 1030 -83.0" opacity="0.86"/>
+<path d="M380 239.1 C550 118.5 660.8 40.7 789.2 181.2 S927 194.2 1030 -83.6" opacity="0.88"/>
+<path d="M380 241.8 C550 116.4 662.4 44.5 790.9 184.9 S927 192.9 1030 -84.2" opacity="0.90"/>
+<path d="M380 244.5 C550 114.2 663.9 48.4 792.6 188.6 S927 191.6 1030 -84.8" opacity="0.92"/>
+<path d="M380 247.3 C550 112.1 665.5 52.2 794.3 192.3 S927 190.3 1030 -85.4" opacity="0.93"/>
+<path d="M380 250.0 C550 110.0 667.0 56.0 796.0 196.0 S927 189.0 1030 -86.0" opacity="0.93"/>
+</g>
+<g fill="none" stroke="url(#gold)" stroke-width="1.3">
+<path d="M390 100.0 C542 74.0 651 316.0 764.0 107.0 S900 -39.0 1010 151.0" opacity="0.25"/>
+<path d="M390 102.8 C542 71.2 651 313.4 766.2 104.5 S900 -29.1 1010 155.7" opacity="0.28"/>
+<path d="M390 105.6 C542 68.4 651 310.7 768.5 102.1 S900 -19.2 1010 160.4" opacity="0.30"/>
+<path d="M390 108.5 C542 65.5 651 308.1 770.7 99.6 S900 -9.4 1010 165.1" opacity="0.33"/>
+<path d="M390 111.3 C542 62.7 651 305.4 772.9 97.1 S900 0.5 1010 169.8" opacity="0.36"/>
+<path d="M390 114.1 C542 59.9 651 302.8 775.2 94.6 S900 10.4 1010 174.5" opacity="0.38"/>
+<path d="M390 116.9 C542 57.1 651 300.1 777.4 92.2 S900 20.3 1010 179.2" opacity="0.41"/>
+<path d="M390 119.8 C542 54.2 651 297.5 779.6 89.7 S900 30.2 1010 183.9" opacity="0.44"/>
+<path d="M390 122.6 C542 51.4 651 294.8 781.9 87.2 S900 40.1 1010 188.6" opacity="0.46"/>
+<path d="M390 125.4 C542 48.6 651 292.2 784.1 84.8 S900 49.9 1010 193.4" opacity="0.49"/>
+<path d="M390 128.2 C542 45.8 651 289.5 786.4 82.3 S900 59.8 1010 198.1" opacity="0.51"/>
+<path d="M390 131.1 C542 42.9 651 286.9 788.6 79.8 S900 69.7 1010 202.8" opacity="0.54"/>
+<path d="M390 133.9 C542 40.1 651 284.2 790.8 77.4 S900 79.6 1010 207.5" opacity="0.57"/>
+<path d="M390 136.7 C542 37.3 651 281.6 793.1 74.9 S900 89.5 1010 212.2" opacity="0.59"/>
+<path d="M390 139.5 C542 34.5 651 278.9 795.3 72.4 S900 99.4 1010 216.9" opacity="0.62"/>
+<path d="M390 142.4 C542 31.6 651 276.3 797.5 69.9 S900 109.2 1010 221.6" opacity="0.65"/>
+<path d="M390 145.2 C542 28.8 651 273.6 799.8 67.5 S900 119.1 1010 226.3" opacity="0.67"/>
+<path d="M390 148.0 C542 26.0 651 271.0 802.0 65.0 S900 129.0 1010 231.0" opacity="0.70"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M40 44h36" stroke="#7be3ca" stroke-width="3"/>
+<text x="90" y="51" font-weight="bold" font-size="19" fill="#89e3d1" letter-spacing="2.7">QUANTITATIVE RESEARCH</text>
+<text x="36" y="137" font-family="Georgia, 'Times New Roman', serif" font-size="83" letter-spacing="-2" fill="#fafaf4">Jialin Zhao</text>
+<text x="40" y="188" font-size="26" fill="#d6e5ef">AI agents   ·   Model validation</text>
+</g>
+</g>
+</svg>
