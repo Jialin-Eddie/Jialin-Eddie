@@ -44,6 +44,15 @@ I run [independent software checks](tools/benchmark.py) against fixed revisions.
 The document checks caught a missing chunk but accepted a blank page and a reversed instruction.<br>
 [Inspect the failures](PORTFOLIO.md#document-workflows) · [Research memory](PORTFOLIO.md#research-memory)
 
+## Financial research communication
+
+A quantitative result is useful only if its assumptions, units and limitations survive the explanation.
+
+- [Gold jewelry premium research](https://github.com/Jialin-Eddie/gold-jewelry-premium-report/tree/0fb376744cc02dc6c9ff1283d9a7e7adbfa9f1af) separates quoted retail premiums, recycling spreads and market-price changes. The report includes source caveats and analysis scripts; market data must be obtained separately under its license.
+- [Video Production](https://github.com/Jialin-Eddie/video-production/tree/04a75e983621e8a3024787dea5b8b3cc238e91b2) renders timed Chinese charts from JSON using Python and FFmpeg. The included quarterly example uses synthetic data, and the repository records engineering regressions and same-family AI visual reviews rather than audience validation.
+
+[Research communication case](PORTFOLIO.md#research-communication)
+
 ## Background
 
 **Eurex Clearing (Deutsche Börse Group)** · Model validation, VaR backtesting and liquidity stress testing<br>
