@@ -4,7 +4,7 @@
 
 I separate three questions in a research review. What was observable when the decision was made? Which output should change if an input changes? Which result would invalidate the claim?
 
-[Agent forecasts](#agent-forecasts) · [Equities](#equity-risk) · [ETFs](#market-data) · [Execution](#trade-execution) · [Credit](#credit-risk) · [Electricity](#electricity-prices) · [Documents](#document-workflows) · [Memory](#research-memory)
+[Agent forecasts](#agent-forecasts) · [Equities](#equity-risk) · [ETFs](#market-data) · [Execution](#trade-execution) · [Credit](#credit-risk) · [Electricity](#electricity-prices) · [Documents](#document-workflows) · [Memory](#research-memory) · [Research communication](#research-communication)
 
 ## Agent forecasts
 
@@ -85,3 +85,11 @@ Run `python tools/document_probe.py doc` after [setup](evidence/README.md). [Fau
 ![Proposed architecture for candidate generation, independent evaluation and reviewed memory](assets/lab.svg)
 
 This diagram is a research plan. The public harness tests software behavior. Comparing fresh sessions, persistent memory, supervision and delegation requires separate runs with matched tools, models and budgets. I would retain first submissions and retries, isolate unseen tasks and compare failure recurrence alongside cost. The public probes do not rank agent architectures.
+
+## Research communication
+
+**From a reproducible number to a readable visual.** The [gold jewelry premium report](https://github.com/Jialin-Eddie/gold-jewelry-premium-report/blob/0fb376744cc02dc6c9ff1283d9a7e7adbfa9f1af/README.md) separates the quoted jewelry purchase price, recycling price and the underlying market price. These are distinct data contracts: retail observations are snapshots, spot and futures prices are not interchangeable, and raw data must be reacquired under the relevant permissions. [Analysis script](https://github.com/Jialin-Eddie/gold-jewelry-premium-report/blob/0fb376744cc02dc6c9ff1283d9a7e7adbfa9f1af/analyze_gold.py).
+
+Independently, the [Video Production demo](https://github.com/Jialin-Eddie/video-production/blob/04a75e983621e8a3024787dea5b8b3cc238e91b2/subskills/motionfx/specs/quarterly.json) renders a 12-second synthetic chart with three values (1.2%, 1.4%, 1.1%). It keeps the axes and comparison context visible and computes the second-minus-first difference as 0.2 percentage points. The [version 2.5.1 README](https://github.com/Jialin-Eddie/video-production/blob/04a75e983621e8a3024787dea5b8b3cc238e91b2/README.md) documents existing AI visual evaluations and engineering checks; audience-level learning and preference have not been established.
+
+These are two existing, separate examples. The proposed next demonstration would connect a licensed public financial input to an auditable chart and then to an animation, using the existing render pipeline. It is not a completed end-to-end evaluation.
